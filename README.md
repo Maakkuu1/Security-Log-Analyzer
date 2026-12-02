@@ -20,6 +20,16 @@ It processes security events, displays important statistics, and provides a visu
 - **Event Distribution** – Visualize security event counts through a bar chart.
 - **Interactive Dashboard** – View processed security logs in a web interface.
 
+## 📸 Application Screenshots
+
+### Security Dashboard Overview
+
+![Security Log Analyzer Dashboard](screenshots/dashboard-overview.png)
+
+### Brute-Force Detection
+
+![Potential Brute-Force Activity](screenshots/brute-force-detection.png)
+
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
